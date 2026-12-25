@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video delivery · Shadow-Rclone</title><meta name="description" content="A personal upload tool for sending selected finished videos to Google Drive.">
+<link rel="stylesheet" href="site.css"></head>
+<body>
+<header><a class="brand" href="./"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#00695c"/><path d="M8 24h18M17 21V8m-7 7 7-7 7 7" stroke="#faf9f2" stroke-width="2.5" fill="none"/></svg>Shadow-Rclone</a>
+<nav aria-label="Main"><a aria-current="page" href="./">Overview</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></nav></header>
+<main><section class="hero"><div><h1>From final render to Google Drive.</h1>
+<p>Shadow-Rclone is a personal tool for copying a finished video to the operator’s Google Drive. The operator selects an MP4 or requests delivery as part of a render job.</p>
+<a href="privacy.html">Read the privacy policy →</a></div>
+<svg viewBox="0 0 460 344" role="img" aria-label="A finished video travels from a film frame to a cloud folder">
+<rect width="460" height="344" fill="#deece4" rx="26"/>
+<path d="M96 220V102Q96 74 124 74H324M356 136V253Q356 280 328 280H180" stroke="#147063" stroke-width="3" stroke-dasharray="5 8" fill="none"/>
+<path d="m85 114 11-12 11 12m238 126 11 12 11-12" fill="none" stroke="#00695c" stroke-width="3"/>
+<path fill="#00695c" d="M254 56q0-12 12-12h53l17 17h73q10 0 10 10v87H254Z"/>
+<rect x="254" y="78" width="165" height="90" rx="10" fill="#168676"/>
+<path d="M313 139a15 15 0 0 1 0-30 24 24 0 0 1 46 4 13 13 0 1 1 1 26Z" fill="#faf9f2"/>
+<rect x="40" y="150" width="195" height="143" rx="12" fill="#112d36"/>
+<path stroke="#deece4" stroke-width="7" stroke-dasharray="10 10" d="M53 163H222M53 280H222"/>
+<rect x="52" y="174" width="171" height="95" fill="#ffb469"/><circle cx="137" cy="221" r="30" fill="#faf9f2"/><path d="M130 206v30l22-15Z" fill="#112d36"/>
+</svg></section>
+<section class="details"><div><h2>What gets copied?</h2><p>The delivery script checks the selected file and destination before sending it. It leaves the local original in place and does not automatically share the copy.</p></div>
+<div><h2>Why connect Drive?</h2><p>Google’s <code>drive.file</code> permission lets the tool create and check its own uploads without access to the entire Drive. Authorization takes place in Google’s sign-in flow. This site has no sign-in form.</p></div></section></main>
+<footer><span>Shadow-Rclone · Personal use</span><a href="https://github.com/han3on/shadow-rclone/issues">Contact the operator on GitHub</a></footer>
+</body></html>
